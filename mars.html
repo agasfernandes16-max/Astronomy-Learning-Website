@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BigPlanetarium – Explore Mars, the Red Planet. Learn about its geography, atmosphere, and the missions searching for life." />
+  <title>BigPlanetarium – Mars</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="starfield-canvas" aria-hidden="true" role="presentation"></canvas>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header role="banner">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon" aria-hidden="true">🌌</span>
+        <span class="logo-text">BigPlanetarium</span>
+      </div>
+      <nav aria-label="Primary navigation">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+          <span class="hamburger-bar" aria-hidden="true"></span>
+          <span class="hamburger-bar" aria-hidden="true"></span>
+          <span class="hamburger-bar" aria-hidden="true"></span>
+        </button>
+        <ul id="nav-menu" role="list">
+          <li><a href="index.html">Milky Way</a></li>
+          <li><a href="mars.html" aria-current="page">Mars</a></li>
+          <li><a href="solar-system.html">Solar System</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- Hero -->
+    <section class="hero hero-mars" aria-label="Introduction to Mars">
+      <div class="nebula-orb" aria-hidden="true"></div>
+      <div class="stars-bg" aria-hidden="true"></div>
+      <div class="hero-floating-orb" aria-hidden="true"></div>
+      <div class="hero-content">
+        <h1>Mars – The Red Planet</h1>
+        <p class="hero-subtitle">Mars is the fourth planet from the Sun — a cold, dusty world with the tallest volcano and deepest canyon in the Solar System.</p>
+        <a href="#mars-overview" class="btn btn-primary">Discover Mars</a>
+        <canvas id="mars-planet-canvas" aria-hidden="true" role="presentation"></canvas>
+      </div>
+      <a href="#mars-overview" class="scroll-indicator" aria-hidden="true">↓</a>
+    </section>
+
+    <!-- Overview -->
+    <section id="mars-overview" class="section" aria-labelledby="mars-overview-heading">
+      <div class="container">
+        <h2 id="mars-overview-heading">Planet Overview</h2>
+        <div class="two-col">
+          <div class="text-block">
+            <p>Mars is about <strong>half the size of Earth</strong> with a diameter of 6,779 km. A day on Mars (called a <em>sol</em>) lasts 24 hours and 37 minutes — almost the same as on Earth.</p>
+            <p>Its distinctive red colour comes from <strong>iron oxide (rust)</strong> covering much of its surface. Mars has two small moons: <strong>Phobos</strong> and <strong>Deimos</strong>.</p>
+            <p>The Martian atmosphere is very thin — about 1% of Earth's atmospheric pressure — and composed of 95% carbon dioxide, making it unbreathable for humans without life support.</p>
+          </div>
+          <figure class="image-block">
+            <img
+              src="images/mars.svg"
+              alt="A close-up view of Mars from space showing its reddish-orange surface, craters, and the polar ice cap"
+              width="600"
+              height="400"
+              loading="lazy"
+            />
+            <figcaption>Mars photographed by NASA's Mars Reconnaissance Orbiter</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Table -->
+    <section class="section section-dark" aria-labelledby="stats-heading">
+      <div class="container">
+        <h2 id="stats-heading">Mars at a Glance</h2>
+        <div class="table-wrapper" role="region" aria-label="Mars statistics table" tabindex="0">
+          <table>
+            <caption>Key statistics about Mars compared to Earth</caption>
+            <thead>
+              <tr>
+                <th scope="col">Property</th>
+                <th scope="col">Mars</th>
+                <th scope="col">Earth</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Diameter</th>
+                <td>6,779 km</td>
+                <td>12,742 km</td>
+              </tr>
+              <tr>
+                <th scope="row">Distance from Sun</th>
+                <td>228 million km</td>
+                <td>150 million km</td>
+              </tr>
+              <tr>
+                <th scope="row">Day Length</th>
+                <td>24 h 37 min</td>
+                <td>24 h 00 min</td>
+              </tr>
+              <tr>
+                <th scope="row">Year Length</th>
+                <td>687 Earth days</td>
+                <td>365 days</td>
+              </tr>
+              <tr>
+                <th scope="row">Average Temperature</th>
+                <td>−60 °C (−80 °F)</td>
+                <td>15 °C (59 °F)</td>
+              </tr>
+              <tr>
+                <th scope="row">Gravity</th>
+                <td>3.72 m/s² (38% of Earth)</td>
+                <td>9.81 m/s²</td>
+              </tr>
+              <tr>
+                <th scope="row">Moons</th>
+                <td>2 (Phobos &amp; Deimos)</td>
+                <td>1 (The Moon)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Landmarks -->
+    <section class="section" aria-labelledby="landmarks-heading">
+      <div class="container">
+        <h2 id="landmarks-heading">Famous Martian Landmarks</h2>
+        <div class="cards" role="list">
+
+          <article class="card" role="listitem">
+            <div class="card-icon" aria-hidden="true">🌋</div>
+            <h3>Olympus Mons</h3>
+            <p>The largest volcano in the Solar System, standing <strong>21.9 km</strong> high — nearly three times the height of Mount Everest. It is about the size of France.</p>
+          </article>
+
+          <article class="card" role="listitem">
+            <div class="card-icon" aria-hidden="true">🏜️</div>
+            <h3>Valles Marineris</h3>
+            <p>A system of canyons stretching <strong>4,000 km</strong> across — roughly the width of the United States. At its deepest it plunges 7 km down.</p>
+          </article>
+
+          <article class="card" role="listitem">
+            <div class="card-icon" aria-hidden="true">❄️</div>
+            <h3>Polar Ice Caps</h3>
+            <p>Both the north and south poles have ice caps made of water ice and dry ice (frozen CO₂). They grow and shrink with the Martian seasons.</p>
+          </article>
+
+          <article class="card" role="listitem">
+            <div class="card-icon" aria-hidden="true">💨</div>
+            <h3>Dust Storms</h3>
+            <p>Mars experiences the largest dust storms in the Solar System. Global storms can last for months and cover the entire planet, reducing sunlight dramatically.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Missions -->
+    <section class="section section-dark" aria-labelledby="missions-heading">
+      <div class="container">
+        <h2 id="missions-heading">Mars Missions</h2>
+        <p>Humanity has sent over 50 missions to Mars. Here are some of the most significant.</p>
+
+        <ol class="timeline" aria-label="Timeline of Mars missions">
+          <li class="timeline-item">
+            <span class="timeline-year">1965</span>
+            <div class="timeline-content">
+              <h3>Mariner 4</h3>
+              <p>The first spacecraft to fly by Mars, returning the first close-up images of another planet.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-year">1976</span>
+            <div class="timeline-content">
+              <h3>Viking 1 &amp; 2</h3>
+              <p>NASA's first successful Mars landers. They conducted experiments searching for signs of life — the first such attempt on another planet.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-year">2004</span>
+            <div class="timeline-content">
+              <h3>Spirit &amp; Opportunity Rovers</h3>
+              <p>Twin rovers that discovered evidence that Mars once had liquid water. Opportunity operated for a record 15 years.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-year">2012</span>
+            <div class="timeline-content">
+              <h3>Curiosity Rover</h3>
+              <p>Still active today, Curiosity has confirmed Mars was once capable of supporting microbial life and is studying its climate and geology.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-year">2021</span>
+            <div class="timeline-content">
+              <h3>Perseverance &amp; Ingenuity</h3>
+              <p>Perseverance searches for biosignatures and collects samples. Ingenuity became the first aircraft to achieve powered flight on another world.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Interactive: Mars Weight Calculator -->
+    <section class="section" aria-labelledby="calc-heading">
+      <div class="container">
+        <h2 id="calc-heading">Your Weight on Mars</h2>
+        <p>Gravity on Mars is only 38% of Earth's. Enter your weight on Earth to find out how much you'd weigh on Mars!</p>
+
+        <form class="calc-form" id="weight-calc" aria-label="Mars weight calculator" novalidate>
+          <div class="form-group">
+            <label for="earth-weight">Your weight on Earth</label>
+            <div class="input-row">
+              <input
+                type="number"
+                id="earth-weight"
+                name="earth-weight"
+                min="1"
+                max="500"
+                placeholder="e.g. 70"
+                aria-describedby="weight-hint weight-error"
+                required
+              />
+              <select id="weight-unit" name="weight-unit" aria-label="Choose weight unit">
+                <option value="kg" selected>kg</option>
+                <option value="lbs">lbs</option>
+              </select>
+            </div>
+            <p id="weight-hint" class="hint">Enter a weight between 1 and 500.</p>
+            <p id="weight-error" class="error" role="alert" aria-live="polite" hidden></p>
+          </div>
+          <button type="submit" class="btn btn-primary">Calculate</button>
+        </form>
+
+        <div id="calc-result" class="calc-result" aria-live="polite" aria-atomic="true" hidden>
+          <p>On Mars you would weigh approximately <strong id="mars-weight-value"></strong><span id="mars-weight-unit"></span> — that is 38% of your Earth weight!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Navigation to other pages -->
+    <section class="section section-dark" aria-label="Explore more">
+      <div class="container">
+        <h2>Keep Exploring</h2>
+        <div class="explore-cards">
+          <a href="index.html" class="explore-card" aria-label="Go to the Milky Way page">
+            <span class="explore-icon" aria-hidden="true">🌌</span>
+            <h3>Milky Way</h3>
+            <p>Step back and explore our entire home galaxy.</p>
+          </a>
+          <a href="solar-system.html" class="explore-card" aria-label="Go to the Solar System page">
+            <span class="explore-icon" aria-hidden="true">☀️</span>
+            <h3>Solar System</h3>
+            <p>Discover all eight planets orbiting our Sun.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container">
+      <p>&copy; 2026 BigPlanetarium. Educational content for all ages.</p>
+      <nav aria-label="Footer navigation">
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

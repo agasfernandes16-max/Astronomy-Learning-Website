@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BigPlanetarium – Explore the Solar System. Learn about all eight planets and our Sun through an interactive gallery." />
+  <title>BigPlanetarium – Solar System</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="starfield-canvas" aria-hidden="true" role="presentation"></canvas>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header role="banner">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon" aria-hidden="true">🌌</span>
+        <span class="logo-text">BigPlanetarium</span>
+      </div>
+      <nav aria-label="Primary navigation">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+          <span class="hamburger-bar" aria-hidden="true"></span>
+          <span class="hamburger-bar" aria-hidden="true"></span>
+          <span class="hamburger-bar" aria-hidden="true"></span>
+        </button>
+        <ul id="nav-menu" role="list">
+          <li><a href="index.html">Milky Way</a></li>
+          <li><a href="mars.html">Mars</a></li>
+          <li><a href="solar-system.html" aria-current="page">Solar System</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- Hero -->
+    <section class="hero hero-solar" aria-label="Welcome to the Solar System page">
+      <div class="nebula-orb" aria-hidden="true"></div>
+      <div class="stars-bg" aria-hidden="true"></div>
+      <div class="hero-floating-orb" aria-hidden="true"></div>
+      <div class="hero-content">
+        <h1>Our Solar System</h1>
+        <p class="hero-subtitle">Eight planets, hundreds of moons, countless asteroids and comets — all orbiting a single star: our Sun.</p>
+        <a href="#planet-explorer" class="btn btn-primary">Explore the Planets</a>
+      </div>
+      <a href="#planet-explorer" class="scroll-indicator" aria-hidden="true">↓</a>
+    </section>
+
+    <!-- Planet Explorer -->
+    <section id="planet-explorer" class="section" aria-labelledby="explorer-heading">
+      <div class="container">
+        <h2 id="explorer-heading">Planet Explorer</h2>
+        <p>Select a planet below to learn more about it.</p>
+
+        <!-- Planet Selector Tabs -->
+        <div class="planet-tabs" role="tablist" aria-label="Select a planet">
+          <button role="tab" aria-selected="true" aria-controls="panel-mercury" id="tab-mercury" class="planet-tab active">
+            <span class="tab-icon" aria-hidden="true">⚫</span>
+            <span>Mercury</span>
+          </button>
+          <button role="tab" aria-selected="false" aria-controls="panel-venus" id="tab-venus" class="planet-tab">
+            <span class="tab-icon" aria-hidden="true">🟡</span>
+            <span>Venus</span>
+          </button>
+          <button role="tab" aria-selected="false" aria-controls="panel-earth" id="tab-earth" class="planet-tab">
+            <span class="tab-icon" aria-hidden="true">🔵</span>
+            <span>Earth</span>
+          </button>
+          <button role="tab" aria-selected="false" aria-controls="panel-mars" id="tab-mars" class="planet-tab">
+            <span class="tab-icon" aria-hidden="true">🔴</span>
+            <span>Mars</span>
+          </button>
+          <button role="tab" aria-selected="false" aria-controls="panel-jupiter" id="tab-jupiter" class="planet-tab">
+            <span class="tab-icon" aria-hidden="true">🟠</span>
+            <span>Jupiter</span>
+          </button>
+          <button role="tab" aria-selected="false" aria-controls="panel-saturn" id="tab-saturn" class="planet-tab">
+            <span class="tab-icon" aria-hidden="true">🪐</span>
+            <span>Saturn</span>
+          </button>
+          <button role="tab" aria-selected="false" aria-controls="panel-uranus" id="tab-uranus" class="planet-tab">
+            <span class="tab-icon" aria-hidden="true">🩵</span>
+            <span>Uranus</span>
+          </button>
+          <button role="tab" aria-selected="false" aria-controls="panel-neptune" id="tab-neptune" class="planet-tab">
+            <span class="tab-icon" aria-hidden="true">🔷</span>
+            <span>Neptune</span>
+          </button>
+        </div>
+
+        <!-- Planet Panels -->
+        <div class="planet-panels">
+
+          <div id="panel-mercury" role="tabpanel" aria-labelledby="tab-mercury" class="planet-panel active">
+            <div class="planet-detail">
+              <div class="planet-visual">
+                <div class="planet-sphere mercury-sphere" aria-hidden="true"></div>
+              </div>
+              <div class="planet-info">
+                <h3>Mercury</h3>
+                <p>The smallest and innermost planet. Mercury has no atmosphere to retain heat, so temperatures swing from 430°C in the day to –180°C at night — the greatest temperature range in the Solar System.</p>
+                <dl class="planet-stats">
+                  <dt>Type</dt><dd>Terrestrial</dd>
+                  <dt>Diameter</dt><dd>4,879 km</dd>
+                  <dt>Moons</dt><dd>0</dd>
+                  <dt>Distance from Sun</dt><dd>57.9 million km</dd>
+                  <dt>Orbital Period</dt><dd>88 days</dd>
+                </dl>
+              </div>
+            </div>
+          </div>
+
+          <div id="panel-venus" role="tabpanel" aria-labelledby="tab-venus" class="planet-panel" hidden>
+            <div class="planet-detail">
+              <div class="planet-visual">
+                <div class="planet-sphere venus-sphere" aria-hidden="true"></div>
+              </div>
+              <div class="planet-info">
+                <h3>Venus</h3>
+                <p>Venus is the hottest planet in the Solar System (not Mercury!) at 465°C on average, due to its extreme greenhouse effect. It rotates backwards compared to most planets, so the Sun rises in the west.</p>
+                <dl class="planet-stats">
+                  <dt>Type</dt><dd>Terrestrial</dd>
+                  <dt>Diameter</dt><dd>12,104 km</dd>
+                  <dt>Moons</dt><dd>0</dd>
+                  <dt>Distance from Sun</dt><dd>108.2 million km</dd>
+                  <dt>Orbital Period</dt><dd>225 days</dd>
+                </dl>
+              </div>
+            </div>
+          </div>
+
+          <div id="panel-earth" role="tabpanel" aria-labelledby="tab-earth" class="planet-panel" hidden>
+            <div class="planet-detail">
+              <div class="planet-visual">
+                <div class="planet-sphere earth-sphere" aria-hidden="true"></div>
+              </div>
+              <div class="planet-info">
+                <h3>Earth</h3>
+                <p>Our home — the only known planet to harbour life. Earth is the densest planet in the Solar System and has a powerful magnetic field that protects life from harmful solar radiation.</p>
+                <dl class="planet-stats">
+                  <dt>Type</dt><dd>Terrestrial</dd>
+                  <dt>Diameter</dt><dd>12,742 km</dd>
+                  <dt>Moons</dt><dd>1</dd>
+                  <dt>Distance from Sun</dt><dd>149.6 million km</dd>
+                  <dt>Orbital Period</dt><dd>365.25 days</dd>
+                </dl>
+              </div>
+            </div>
+          </div>
+
+          <div id="panel-mars" role="tabpanel" aria-labelledby="tab-mars" class="planet-panel" hidden>
+            <div class="planet-detail">
+              <div class="planet-visual">
+                <div class="planet-sphere mars-sphere" aria-hidden="true"></div>
+              </div>
+              <div class="planet-info">
+                <h3>Mars</h3>
+                <p>The Red Planet has the tallest volcano and the longest canyon system in the Solar System. Its thin atmosphere and water-ice polar caps make it the most Earth-like planet. <a href="mars.html">Read more about Mars →</a></p>
+                <dl class="planet-stats">
+                  <dt>Type</dt><dd>Terrestrial</dd>
+                  <dt>Diameter</dt><dd>6,779 km</dd>
+                  <dt>Moons</dt><dd>2</dd>
+                  <dt>Distance from Sun</dt><dd>228 million km</dd>
+                  <dt>Orbital Period</dt><dd>687 days</dd>
+                </dl>
+              </div>
+            </div>
+          </div>
+
+          <div id="panel-jupiter" role="tabpanel" aria-labelledby="tab-jupiter" class="planet-panel" hidden>
+            <div class="planet-detail">
+              <div class="planet-visual">
+                <div class="planet-sphere jupiter-sphere" aria-hidden="true"></div>
+              </div>
+              <div class="planet-info">
+                <h3>Jupiter</h3>
+                <p>The largest planet — so big that all other planets could fit inside it. Jupiter's Great Red Spot is a storm that has raged for at least 350 years. It has 95 known moons.</p>
+                <dl class="planet-stats">
+                  <dt>Type</dt><dd>Gas Giant</dd>
+                  <dt>Diameter</dt><dd>139,820 km</dd>
+                  <dt>Moons</dt><dd>95</dd>
+                  <dt>Distance from Sun</dt><dd>778 million km</dd>
+                  <dt>Orbital Period</dt><dd>11.9 years</dd>
+                </dl>
+              </div>
+            </div>
+          </div>
+
+          <div id="panel-saturn" role="tabpanel" aria-labelledby="tab-saturn" class="planet-panel" hidden>
+            <div class="planet-detail">
+              <div class="planet-visual">
+                <div class="planet-sphere saturn-sphere" aria-hidden="true"></div>
+                <div class="saturn-ring" aria-hidden="true"></div>
+              </div>
+              <div class="planet-info">
+                <h3>Saturn</h3>
+                <p>Famous for its spectacular ring system, Saturn is the least dense planet — it would float on water! Its rings are made of ice and rock, and it has 146 known moons including Titan, which has a thick atmosphere.</p>
+                <dl class="planet-stats">
+                  <dt>Type</dt><dd>Gas Giant</dd>
+                  <dt>Diameter</dt><dd>116,460 km</dd>
+                  <dt>Moons</dt><dd>146</dd>
+                  <dt>Distance from Sun</dt><dd>1.43 billion km</dd>
+                  <dt>Orbital Period</dt><dd>29.5 years</dd>
+                </dl>
+              </div>
+            </div>
+          </div>
+
+          <div id="panel-uranus" role="tabpanel" aria-labelledby="tab-uranus" class="planet-panel" hidden>
+            <div class="planet-detail">
+              <div class="planet-visual">
+                <div class="planet-sphere uranus-sphere" aria-hidden="true"></div>
+              </div>
+              <div class="planet-info">
+                <h3>Uranus</h3>
+                <p>An ice giant that rotates on its side — its axis is tilted 98° so it essentially rolls around the Sun. Uranus is the coldest planetary atmosphere at –224°C despite not being the furthest from the Sun.</p>
+                <dl class="planet-stats">
+                  <dt>Type</dt><dd>Ice Giant</dd>
+                  <dt>Diameter</dt><dd>50,724 km</dd>
+                  <dt>Moons</dt><dd>28</dd>
+                  <dt>Distance from Sun</dt><dd>2.87 billion km</dd>
+                  <dt>Orbital Period</dt><dd>84 years</dd>
+                </dl>
+              </div>
+            </div>
+          </div>
+
+          <div id="panel-neptune" role="tabpanel" aria-labelledby="tab-neptune" class="planet-panel" hidden>
+            <div class="planet-detail">
+              <div class="planet-visual">
+                <div class="planet-sphere neptune-sphere" aria-hidden="true"></div>
+              </div>
+              <div class="planet-info">
+                <h3>Neptune</h3>
+                <p>The furthest planet from the Sun and the windiest in the Solar System, with wind speeds up to 2,100 km/h. Neptune has never been visited by a spacecraft since Voyager 2 in 1989.</p>
+                <dl class="planet-stats">
+                  <dt>Type</dt><dd>Ice Giant</dd>
+                  <dt>Diameter</dt><dd>49,244 km</dd>
+                  <dt>Moons</dt><dd>16</dd>
+                  <dt>Distance from Sun</dt><dd>4.5 billion km</dd>
+                  <dt>Orbital Period</dt><dd>165 years</dd>
+                </dl>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Orbital Diagram -->
+    <section class="section section-dark" aria-labelledby="orbit-heading">
+      <div class="container">
+        <h2 id="orbit-heading">The Solar System to Scale (Relative Order)</h2>
+        <p>This diagram shows the planets in order from the Sun. The size proportions are approximate for illustration.</p>
+
+        <div class="orbit-diagram" aria-label="Simplified solar system diagram showing the Sun and eight planets in order of distance" role="img">
+          <canvas id="orbit-canvas" aria-hidden="true" role="presentation"></canvas>
+          <div class="orbit-sun" aria-label="Sun">☀️</div>
+          <div class="orbit-row">
+            <div class="orbit-planet" style="--size:0.4em; --color:#a0a0a0;" aria-label="Mercury">
+              <div class="o-ball"></div>
+              <span>Mercury</span>
+            </div>
+            <div class="orbit-planet" style="--size:0.95em; --color:#d4a017;" aria-label="Venus">
+              <div class="o-ball"></div>
+              <span>Venus</span>
+            </div>
+            <div class="orbit-planet" style="--size:1em; --color:#1a6bbd;" aria-label="Earth">
+              <div class="o-ball"></div>
+              <span>Earth</span>
+            </div>
+            <div class="orbit-planet" style="--size:0.55em; --color:#c1440e;" aria-label="Mars">
+              <div class="o-ball"></div>
+              <span>Mars</span>
+            </div>
+            <div class="orbit-planet" style="--size:3em; --color:#c88b3a;" aria-label="Jupiter">
+              <div class="o-ball"></div>
+              <span>Jupiter</span>
+            </div>
+            <div class="orbit-planet" style="--size:2.5em; --color:#e4d191;" aria-label="Saturn">
+              <div class="o-ball"></div>
+              <span>Saturn</span>
+            </div>
+            <div class="orbit-planet" style="--size:1.8em; --color:#7de8e8;" aria-label="Uranus">
+              <div class="o-ball"></div>
+              <span>Uranus</span>
+            </div>
+            <div class="orbit-planet" style="--size:1.7em; --color:#3f54ba;" aria-label="Neptune">
+              <div class="o-ball"></div>
+              <span>Neptune</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="section" aria-labelledby="ss-video-heading">
+      <div class="container">
+        <h2 id="ss-video-heading">Watch: The Solar System Explained</h2>
+        <p>This NASA overview takes you on a journey through all eight planets of our Solar System.</p>
+        <div class="video-wrapper">
+          <iframe
+            title="NASA overview: Our Solar System – the eight planets explained"
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/libKVRa01L8"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <p class="video-caption">Video: NASA Jet Propulsion Laboratory – <em>Our Solar System</em></p>
+      </div>
+    </section>
+
+    <!-- Navigation to other pages -->
+    <section class="section section-dark" aria-label="Explore more">
+      <div class="container">
+        <h2>Keep Exploring</h2>
+        <div class="explore-cards">
+          <a href="index.html" class="explore-card" aria-label="Go to the Milky Way page">
+            <span class="explore-icon" aria-hidden="true">🌌</span>
+            <h3>Milky Way</h3>
+            <p>Step back and explore our entire home galaxy.</p>
+          </a>
+          <a href="mars.html" class="explore-card" aria-label="Go to the Mars page">
+            <span class="explore-icon" aria-hidden="true">🔴</span>
+            <h3>Mars</h3>
+            <p>Dive deep into the Red Planet and its missions.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container">
+      <p>&copy; 2026 BigPlanetarium. Educational content for all ages.</p>
+      <nav aria-label="Footer navigation">
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

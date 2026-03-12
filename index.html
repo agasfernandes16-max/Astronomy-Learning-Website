@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BigPlanetarium – Explore the Milky Way galaxy, its stars, nebulae, and wonders of our universe." />
+  <title>BigPlanetarium – The Milky Way</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="starfield-canvas" aria-hidden="true" role="presentation"></canvas>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header role="banner">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon" aria-hidden="true">🌌</span>
+        <span class="logo-text">BigPlanetarium</span>
+      </div>
+      <nav aria-label="Primary navigation">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+          <span class="hamburger-bar" aria-hidden="true"></span>
+          <span class="hamburger-bar" aria-hidden="true"></span>
+          <span class="hamburger-bar" aria-hidden="true"></span>
+        </button>
+        <ul id="nav-menu" role="list">
+          <li><a href="index.html" aria-current="page">Milky Way</a></li>
+          <li><a href="mars.html">Mars</a></li>
+          <li><a href="solar-system.html">Solar System</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- Hero Section -->
+    <section class="hero" aria-label="Welcome to BigPlanetarium">
+      <div class="nebula-orb" aria-hidden="true"></div>
+      <div class="stars-bg" aria-hidden="true"></div>
+      <div class="hero-floating-orb" aria-hidden="true"></div>
+      <div class="hero-content">
+        <h1>Our Home Galaxy</h1>
+        <p class="hero-subtitle">Journey through the Milky Way — a barred spiral galaxy stretching 100,000 light-years across, home to over 200 billion stars including our own Sun.</p>
+        <a href="#milky-way-facts" class="btn btn-primary">Explore Now</a>
+        <canvas id="galaxy-canvas" class="galaxy-canvas" aria-hidden="true" role="presentation"></canvas>
+      </div>
+      <a href="#milky-way-facts" class="scroll-indicator" aria-hidden="true">↓</a>
+    </section>
+
+    <!-- What Is the Milky Way -->
+    <section id="milky-way-facts" class="section" aria-labelledby="what-heading">
+      <div class="container">
+        <h2 id="what-heading">What Is the Milky Way?</h2>
+        <div class="two-col">
+          <div class="text-block">
+            <p>The Milky Way is a <strong>barred spiral galaxy</strong> that contains our Solar System. It is estimated to be about <strong>13.6 billion years old</strong> — nearly as old as the universe itself.</p>
+            <p>When you look up at a clear night sky far from city lights, the faint band of light stretching across the sky is the combined glow of billions of stars in the disk of our galaxy — that is the Milky Way.</p>
+            <p>At its centre lies <strong>Sagittarius A*</strong>, a supermassive black hole with a mass roughly 4 million times that of our Sun.</p>
+          </div>
+          <figure class="image-block">
+            <img
+              src="images/milky-way.svg"
+              alt="A wide-angle photograph of the Milky Way galaxy arc stretching across a dark night sky above a mountain landscape"
+              width="600"
+              height="400"
+              loading="lazy"
+            />
+            <figcaption>The Milky Way viewed from a dark-sky site. Photo: NASA</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Facts Cards -->
+    <section class="section section-dark" aria-labelledby="facts-heading">
+      <canvas id="asteroid-canvas" aria-hidden="true" role="presentation"></canvas>
+      <div class="container">
+        <h2 id="facts-heading">Key Facts</h2>
+        <div class="cards" role="list">
+
+          <article class="card" role="listitem">
+            <div class="card-icon" aria-hidden="true">⭐</div>
+            <h3>200–400 Billion Stars</h3>
+            <p>The Milky Way contains hundreds of billions of stars. Our Sun is just one of them, located on the Orion Arm, roughly 26,000 light-years from the galactic centre.</p>
+          </article>
+
+          <article class="card" role="listitem">
+            <div class="card-icon" aria-hidden="true">📏</div>
+            <h3>100,000 Light-Years Wide</h3>
+            <p>If you could travel at the speed of light, it would still take 100,000 years to cross the galaxy from one edge to the other.</p>
+          </article>
+
+          <article class="card" role="listitem">
+            <div class="card-icon" aria-hidden="true">🌀</div>
+            <h3>4 Spiral Arms</h3>
+            <p>Our galaxy has four major spiral arms: Perseus, Norma, Scutum-Centaurus, and Sagittarius, with several minor arms and spurs.</p>
+          </article>
+
+          <article class="card" role="listitem">
+            <div class="card-icon" aria-hidden="true">⚫</div>
+            <h3>Supermassive Black Hole</h3>
+            <p>At its core sits Sagittarius A*, a black hole 4 million times the mass of our Sun. It was imaged for the first time in 2022 by the Event Horizon Telescope.</p>
+          </article>
+
+          <article class="card" role="listitem">
+            <div class="card-icon" aria-hidden="true">🌑</div>
+            <h3>85% Dark Matter</h3>
+            <p>Most of the Milky Way's mass is invisible dark matter. Its gravitational pull keeps the galaxy's stars, gas, and dust together.</p>
+          </article>
+
+          <article class="card" role="listitem">
+            <div class="card-icon" aria-hidden="true">🔭</div>
+            <h3>230 Million Year Orbit</h3>
+            <p>Our Solar System orbits the galactic centre once every 230 million years — a period known as a <em>cosmic year</em> or <em>galactic year</em>.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="section" aria-labelledby="video-heading">
+      <div class="container">
+        <h2 id="video-heading">Watch: A Tour of the Milky Way</h2>
+        <p>Embark on a virtual journey through our galaxy. The video below is a NASA visualisation of the Milky Way's structure and scale.</p>
+        <div class="video-wrapper">
+          <iframe
+            title="NASA visualisation: A Tour of the Milky Way galaxy"
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/Yla5i5tzXKE?si=XYr-29kEnE_Dp0uS"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <p class="video-caption">Video: NASA Goddard Space Flight Center – <em>Tour of the Milky Way</em></p>
+      </div>
+    </section>
+
+    <!-- Interactive Quiz -->
+    <section class="section section-dark" aria-labelledby="quiz-heading">
+      <div class="container">
+        <h2 id="quiz-heading">Test Your Knowledge</h2>
+        <p>Answer the question below to check what you've learned about the Milky Way.</p>
+
+        <div class="quiz" id="quiz" aria-live="polite">
+          <p class="quiz-question" id="quiz-question-text">Question 1 of 3</p>
+          <p class="quiz-prompt" id="quiz-prompt"></p>
+
+          <div class="quiz-options" id="quiz-options" role="group" aria-labelledby="quiz-prompt"></div>
+
+          <div class="quiz-feedback" id="quiz-feedback" role="status" aria-atomic="true"></div>
+
+          <button class="btn btn-secondary" id="quiz-next" aria-label="Go to next quiz question" hidden>Next Question</button>
+          <div class="quiz-result" id="quiz-result" aria-live="assertive"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Navigation to other pages -->
+    <section class="section" aria-label="Explore more">
+      <div class="container">
+        <h2>Keep Exploring</h2>
+        <div class="explore-cards">
+          <a href="mars.html" class="explore-card" aria-label="Go to the Mars page">
+            <span class="explore-icon" aria-hidden="true">🔴</span>
+            <h3>Mars</h3>
+            <p>The Red Planet — discover its mountains, canyons, and the missions searching for life.</p>
+          </a>
+          <a href="solar-system.html" class="explore-card" aria-label="Go to the Solar System page">
+            <span class="explore-icon" aria-hidden="true">☀️</span>
+            <h3>Solar System</h3>
+            <p>Zoom out and explore all eight planets orbiting our Sun.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container">
+      <p>&copy; 2026 BigPlanetarium. Educational content for all ages.</p>
+      <nav aria-label="Footer navigation">
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
